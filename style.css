@@ -1,0 +1,20 @@
+body{
+    background-color: black;
+}
+nav{
+    background-color: black;
+    margin: auto;
+    padding: 0;
+    text-align: center;
+}
+h1{
+    color: royalblue;
+
+}
+hr{
+    color: white;
+}
+h2{
+    color: white;
+    font-size: 60px;
+}

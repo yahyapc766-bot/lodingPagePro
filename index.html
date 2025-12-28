@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yahya X Coder | Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;900&display=swap" rel="stylesheet">
+    <style>
+        /* 1. Reset and Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #0a0a0a; /* Slightly softer black */
+            font-family: 'Inter', sans-serif;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        /* 2. Navigation / Header Container */
+        .brand-container {
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* 3. Typography Strategy */
+        .brand-title {
+            color: #4169e1; /* Royal Blue */
+            font-size: 1.5rem;
+            letter-spacing: 8px;
+            text-transform: uppercase;
+            font-weight: 400;
+            margin-bottom: -10px; /* Pulls the X closer */
+        }
+
+        .brand-x {
+            font-size: 120px;
+            font-weight: 900;
+            background: linear-gradient(to bottom, #ffffff, #4169e1);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            line-height: 1;
+        }
+
+        /* 4. Professional Divider */
+        .divider {
+            width: 60px;
+            height: 4px;
+            background-color: #4169e1;
+            margin: 20px auto;
+            border: none;
+            border-radius: 2px;
+        }
+
+        /* Subtle Animation */
+        .brand-x:hover {
+            transform: scale(1.05);
+            transition: transform 0.3s ease;
+        }
+    </style>
+</head>
+<body>
+
+   <header>
+      <div class="brand-container">
+          <h1 class="brand-title">Yahya</h1>
+          <div class="brand-x">X</div>
+          <h2 class="brand-title">Coder</h2>
+          <hr class="divider">
+      </div>
+   </header>
+
+</body>
+</html>
